@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.portfolio-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+}
+.navlist {
+   display: flex;
+   flex-direction: row;
+   gap: 3.5rem;
+   height: 15vh;
+   width: 100%;
+   justify-content: center;
+   position: fixed;
+   
+}
+.navlist li {
+    list-style: none;
+}
+.navlist li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.rem;
+    color: white;
+}
+.left-container, .right-container {
+    height: 100vh;
+    display: flex;
+}
+.left-container {
+    background-color: rgb(44, 42, 42);
+    width: 70%;
+    padding-left: 3rem;
+}
+.right-container {
+    background-color: rgb(15, 18, 225);
+    width: 30%;
+    display: flex;
+    align-items: stretch; 
+    justify-content: center;
+    height: 100vh; 
+}
+.icons .fa-brands {
+    color: white;
+    font-size: 1.7rem;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 2rem;
+}
+.content h2{
+    font-size: 3rem;
+    color: #19d8a5;
+}
+.content h1{
+    font-size: 2rem;
+    color: rgb(37, 191, 238);
+}
+.content p{
+    font-size: 1.2rem;
+    color: white;
+}
+.content details{
+    font-size: 1.1rem;
+    color: #19d8a5;
+    max-width: 38rem;
+    margin: 1.1rem 0 3rem 0;
+}
+.button {
+    display: flex;
+    gap: 2rem;
+}
+.button button {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, color 0.2s;
+    animation: pulse 1.5ms infinite alternate;
+}
+.button button:hover {
+    transform: scale(1.08);
+    background: #19d8a5;
+    color: #222;
+}
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(25,216,165,0.5);
+    }
+    100% {
+        box-shadow: 0 0 10px 4px rgba(25,216,165,0.3);
+    }
+}
+.button button:first-child {
+    background-color: transparent;
+    color: #f4f2f5;
+    border: 1px solid #a916bd;
+}
+.button button:last-child {
+    background-color: transparent;
+    color: rgb(228, 225, 231);
+    border: 1px solid #a916a9;
+}
+.icons .fa-brands:hover{
+    cursor: pointer;
+    background: linear-gradient(45deg, #20e66c, #af4261);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.design {
+    position: relative;
+    width: 38rem;
+    height: 38rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.design .circle {
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.circle:first-child {
+    background: transparent;
+    width:38rem;
+    height:38rem;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+}
+.circle:last-child {
+    width:30rem;
+    height:30rem;
+    border-radius: 50%;
+    overflow: hidden;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 40px 10px rgba(255,255,255,0.7), 0 0 0 8px rgba(255,255,255,0.3);
+    border: 4px solid white;
+}
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+    </style>
+</head>
+<body>
+   <div class="portfolio-container">
+    <ul class="navlist">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="left-container">
+        <div class="icons">
+            <a href="https://www.facebook.com/share/179eBigDwp/" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://github.com/chayanBisai" target="_blank" rel="noopener">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://twitter.com/chayanBisai" target="_blank" rel="noopener">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/chayan-bisai-1079532a1?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BqWM15JYGS8%2BRbg4Qf%2Fannw%3D%3D" target="_blank" rel="noopener">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+        </div>
+        <div class="content">
+            <h2>Chayan Bisai</h2>
+            <h1>Welcome to My Portfolio</h1>
+            <p>i am Chayan Bisai from West Bengal .living Chennai. Studying in SRM University.My hobby Drawing . i like heard work.I want to be a ethical hacker and i know ethical hacking but now i am learing very will .I am also learning bug hunting & how to creat Malware .</p>
+            <div class="button">
+                <button>Download resume</button>
+                <button>Contact Me</button>
+            </div>
+        </div>
+    </div>
+    <div class="right-container">
+      <div class="design">
+        <div class="circle"></div>
+        <div class="circle">
+          <img src="image/WhatsApp Image 2.jpg" alt="Profile Picture" class="profile-pic" />
+        </div>
+      </div>
+    </div>
+</body>
+</html>
